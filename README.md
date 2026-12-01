@@ -11,7 +11,7 @@ An English academic portfolio focused on **AI for Real-World Sensing**, inspired
 - Six research studies; four published papers and two manuscripts under review, as listed in the supplied CV.
 - User-supplied portrait and scientific figures, Google Scholar, email, and uploaded PDF CV download.
 
-Research facts come from the supplied CV and linked publications. The downloadable PDF is based on the December 2026 CV, with email and website retained as the public contact details. The website bio lists Xiwen Bai as mentor; the CV retains the original project advisor credits. Tsinghua employment is shown as January 2025–March 2026. Patent application numbers are not represented as granted patents. Publication status should be updated as decisions arrive.
+Research facts come from the supplied CV and linked publications. The downloadable PDF is the site owner’s supplied December 2026 CV. The website bio lists Xiwen Bai as mentor; the CV retains the original project advisor credits. Tsinghua employment is shown as January 2025–March 2026. Patent application numbers are not represented as granted patents. Publication status should be updated as decisions arrive.
 
 ## Open and edit
 
