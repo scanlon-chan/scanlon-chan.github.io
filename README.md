@@ -7,11 +7,11 @@ An English academic portfolio focused on **AI for Real-World Sensing**, inspired
 - Visual learning: vertebral fracture cascades, VerteX-ID, transfer learning, and soft X-ray seed inspection.
 - Signal representations: U-MFCC plant ultrasound.
 - Interpretable prediction: DVT risk stratification.
-- Engineering systems, education, academic service, patents, and software.
+- Engineering systems including wearable indoor localization, education, academic service, patents, and software.
 - Six research studies; four published papers and two manuscripts under review, as listed in the supplied CV.
 - User-supplied portrait and scientific figures, Google Scholar, email, and uploaded PDF CV download.
 
-Research facts come from the supplied CVs. The current public CV is the uploaded PDF, preserved byte-for-byte. The website mentor is Xiwen Bai only, as explicitly requested; the supplied PDF itself still lists Xiwen Bai and Yilin Wang. Tsinghua employment is shown as January 2025–March 2026. Patent application numbers are not represented as granted patents. Publication status should be updated as decisions arrive.
+Research facts come from the supplied CV and linked publications. The downloadable PDF is based on the December 2026 CV, with email and website retained as the public contact details. The website bio lists Xiwen Bai as mentor; the CV retains the original project advisor credits. Tsinghua employment is shown as January 2025–March 2026. Patent application numbers are not represented as granted patents. Publication status should be updated as decisions arrive.
 
 ## Open and edit
 
@@ -37,4 +37,4 @@ The two requested journals display 2025 Journal Impact Factors (released in 2026
 
 ## Research stages
 
-The 8 October 2026 update uses the supplied `Siyu Chen_CV(2).pdf` as the downloadable CV, unchanged. Research cards, publications, the experience timeline, and intellectual-property entries distinguish undergraduate work from RA work. Seed imaging is undergraduate research (August–December 2023); U-MFCC is continued research after graduation (July–December 2024), before the RA appointment. The RA appointment is January 2025–March 2026; DVT follow-up continued through April 2026. Publication years do not determine the research-stage grouping. The U-MFCC patent is grouped with its originating research, not with the RA appointment merely because it was published in 2025.
+Research cards, publications, the experience timeline, and intellectual-property entries distinguish undergraduate work from RA work. Seed imaging is undergraduate research (October 2022–December 2023); U-MFCC is continued research after graduation (July–December 2024), before the RA appointment. The RA appointment is January 2025–March 2026; DVT follow-up continued through April 2026. Publication years do not determine the research-stage grouping. The U-MFCC patent is grouped with its originating research, not with the RA appointment merely because it was published in 2025.

@@ -14,7 +14,7 @@
     "alt": "Two-stage framework connecting enhanced DeepLabv3+ vertebral segmentation and fracture classification.",
     "description": "A two-stage X-ray pipeline separates vertebral segmentation from fracture classification, supporting both fracture identification and differentiation of new and old fractures.",
     "contribution": "Developed an enhanced DeepLabv3+ segmentation module and a downstream classification pipeline for binary and three-class tasks.",
-    "result": "Binary AP 72.90 and three-class AP 50.16, compared with 53.51 and 39.59 for single-stage baselines.",
+    "result": "The cascade achieved mean weighted precision of 72.90% for binary classification and 50.16% for three-class classification.",
     "url": "https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.70479",
     "extra": [
       [
@@ -32,7 +32,7 @@
     "label": "Visual learning",
     "title": "VerteX-ID: multi-task fracture detection",
     "paper": "VerteX-ID: A Multi-Task Learning Framework for Osteoporotic Compression Fracture Detection",
-    "venue": "IISE Transactions on Healthcare Systems Engineering",
+    "venue": "Technology and Health Care",
     "year": "2026",
     "status": "Under review",
     "authors": "Yilin Wang*, <strong>Siyu Chen*</strong>, Hongwei Zhuang*, et al.",
@@ -63,7 +63,7 @@
     "label": "Interpretable prediction",
     "title": "Interpretable preoperative DVT risk stratification",
     "paper": "An interpretable machine learning framework for preoperative deep vein thrombosis risk stratification based on thrombus size in fracture patients",
-    "venue": "Scientific Reports",
+    "venue": "Phlebology",
     "year": "2026",
     "status": "Under review",
     "authors": "Yilin Wang*, <strong>Siyu Chen*</strong>, et al.",
@@ -71,8 +71,8 @@
     "image": "dvt",
     "alt": "DVT study workflow showing risk groups, feature selection, machine learning, and SHAP interpretation.",
     "description": "A three-level risk stratification framework based on thrombus size, using 62 clinical variables from 1,216 fracture patients.",
-    "contribution": "Combined LASSO feature selection, CatBoost, SMOTE, and SHAP analysis to connect predictive performance with clinical interpretation.",
-    "result": "Reported test performance: 96.67% accuracy, 96.67% F1-score, and 98.94% AUC-ROC using 41 selected features.",
+    "contribution": "Used LASSO for feature selection, CatBoost and SMOTE for classification, and SHAP to examine how clinical features contributed to predictions.",
+    "result": null,
     "url": null,
     "extra": [],
     "stage": "ra",
@@ -114,7 +114,7 @@
     "role": "Project leader · First author",
     "image": "umfcc",
     "alt": "U-MFCC feature extraction with adapted Mel filters, IDCT, feature ranking, and PCA.",
-    "description": "Adapting voiceprint recognition methods to purify ultrasonic cavitation waveforms collected from two tree species.",
+    "description": "Built an ultrasonic sensing setup with LabVIEW and adapted voiceprint recognition methods to isolate xylem cavitation signals from two tree species.",
     "contribution": "Developed U-MFCC with adapted Mel filter banks, IDCT, F-ratio feature selection, and PCA; evaluated ECAPA-TDNN, CAM++, and ERes2Net.",
     "result": "The workflow selects 100 feature dimensions and reduces them to 40 with PCA for downstream waveform recognition.",
     "url": "https://www.sciencedirect.com/science/article/pii/S0168169925009470",
@@ -143,7 +143,7 @@
     "alt": "Optimized YOLOv8 architecture for recognizing internal cracks in maize seeds.",
     "description": "Non-destructive inspection of internal cracks in Zhengdan 958 maize seeds using soft X-ray imaging and an optimized YOLOv8 model.",
     "contribution": "Combined wavelet denoising, image standardization, bilateral filtering, and Laplacian sharpening with object detection.",
-    "result": null,
+    "result": "The study reports 99.66% accuracy and an average detection time of 7.49 ms per frame on a mixture of intact and cracked seeds.",
     "url": "https://www.sciencedirect.com/science/article/pii/S0168169923008633",
     "extra": [
       [
@@ -153,6 +153,6 @@
     ],
     "stage": "early",
     "stage_label": "Undergraduate research",
-    "research_dates": "Aug–Dec 2023"
+    "research_dates": "Oct 2022–Dec 2023"
   }
 ]
